@@ -2,12 +2,12 @@
 
 # Skywright Builder Drones · 云筑无人机
 
-[**Download 1.2.2 JAR · 下载模组**](https://github.com/leto0309/skywright-builder-drones/releases/download/v1.2.2/skywright-neoforge-1.21.1-1.2.2.jar) · [Releases · 历史版本](https://github.com/leto0309/skywright-builder-drones/releases) · [Report a bug · 反馈问题](https://github.com/leto0309/skywright-builder-drones/issues) · [中文说明](#中文说明)
+[**Download 1.2.3 JAR · 下载模组**](https://github.com/leto0309/skywright-builder-drones/releases/download/v1.2.3/skywright-neoforge-1.21.1-1.2.3.jar) · [Releases · 历史版本](https://github.com/leto0309/skywright-builder-drones/releases) · [Report a bug · 反馈问题](https://github.com/leto0309/skywright-builder-drones/issues) · [中文说明](#中文说明)
 
 Give a fleet of flying drones a `.litematic` file and the materials to build it. Start with one drone and connect up to 16 per dock. They split the work, reach high blocks without scaffolding and resume after you reload the world.
 
 **Minecraft Java 1.21.1 • NeoForge 21.1.268 or later in the 21.1 series • Java 21**  
-The dock interface is in Simplified Chinese. The steps below include the exact button labels.
+The interface, job status and warnings follow your Minecraft language. Choose English, Simplified Chinese or Traditional Chinese in **Options → Language**. Other languages use English for Skywright and keep the game's own item names. Each player can choose independently.
 
 **Back up your world before clearing terrain.** Unrestricted clearing can permanently remove builds and ores without ordinary drops, including blocks where the schematic specifies air. Check the origin and preview first. Containers and spawners are protected by default. Forced removal requires a second confirmation. The drones cannot recreate a lost spawner.
 
@@ -15,20 +15,20 @@ The dock interface is in Simplified Chinese. The steps below include the exact b
 
 1. Put the release JAR in `mods` and your own `.litematic` in `schematics`. On a server, install the mod on both sides and place the same schematic at the same relative path in the server's `schematics` folder. No schematic is uploaded automatically.
 2. Place a Skywright Dock outside the build area. Leave the top clear. Right-click the dock with each Builder Drone to connect it, then right-click with an empty hand.
-3. Enter the filename with its extension and the origin coordinates. If you use Forgematica, select and enable one placement, then click **读取选中投影** to read its file, origin, rotation and mirror. Forgematica is optional.
-4. Choose clearing and drainage settings before clicking **导入并统计** (import and count). **材料清单** lists missing materials. Put supplies in **内置仓库** (54 slots) or a chest or barrel underneath. Creative players can enable **创造无限** for unlimited supplies.
-5. Click **启动 / 继续** (start or resume). Keep the file in place, stay in the same dimension within 128 blocks of the dock and keep the work area loaded.
+3. Enter the filename with its extension and the origin coordinates. If you use Forgematica, select and enable one placement, then click **Read Placement** to read its file, origin, rotation and mirror. Forgematica is optional.
+4. Choose clearing and drainage settings before clicking **Import & Count**. **Materials** lists missing materials. Put supplies in **Storage** (54 slots) or a chest or barrel underneath. Creative players can enable **Infinite** for unlimited supplies.
+5. Click **Start / Resume**. Keep the file in place, stay in the same dimension within 128 blocks of the dock and keep the work area loaded.
 
 ### Building underground
 
-For an existing spawner farm, align the schematic with the real spawner and leave it protected. Enable **自动排液** before import to collect extra water and lava sources. Supply empty buckets and leave space for filled ones. Temporary seals may remain where liquid flows in from outside. Stop the inflow and repeat the import and build with drainage enabled to clear those seals.
+For an existing spawner farm, align the schematic with the real spawner and leave it protected. Enable **Drain** before import to collect extra water and lava sources. Supply empty buckets and leave space for filled ones. Temporary seals may remain where liquid flows in from outside. Stop the inflow and repeat the import and build with drainage enabled to clear those seals.
 
 ### Limits
 
 - Supports `.litematic` format versions 4–7, up to 4 MiB and 131,072 cells including air. Keep every part of the build within 96 blocks of the dock on each axis.
 - Common vanilla blocks, water sources and bubble columns are supported. Complex blocks can need manual work. Entities, container contents and block entity data are skipped.
 - Use single-player or a trusted server with permission to build. Test claim protection on a backup first.
-- **无人机外观** opens the appearance preview. Drag in a PNG skin or a supported cuboid Blockbench `.bbmodel`. Your choice is local to your client.
+- **Drone Skins** opens the appearance preview. Drag in a PNG skin or a supported cuboid Blockbench `.bbmodel`. Your choice is local to your client.
 
 ### Crafting recipes · 合成配方
 
@@ -40,6 +40,12 @@ Each row below is one row of the 3 × 3 crafting grid. I = iron ingot · 铁锭,
 | Middle · 中 | `C B C` | `R G R` |
 | Bottom · 下 | `I I I` | `C I C` |
 
+### Flight Dock · 飞行调度台
+
+![Flight Dock in English with a sample job](dock.png)
+
+*Sample job with simulated counts · 演示任务，数量为模拟值*
+
 ### Drone preview · 游戏内外观
 
 | Default Kestrel · 默认红隼 | Imported PNG · 自定义配色示例 |
@@ -49,6 +55,8 @@ Each row below is one row of the 3 × 3 crafting grid. I = iron ingot · 铁锭,
 ## 中文说明
 
 **适用 Java 版 Minecraft 1.21.1、NeoForge 21.1.268 及以上的 21.1 系列和 Java 21。** 请下载上方的 JAR。GitHub 自动生成的压缩包只含本页说明和展示素材。
+
+在「选项 → 语言」切换游戏语言，界面、状态和警告会跟随本机设置。支持英文、简体中文和繁体中文。其他语言下云筑使用英文，原版物品名沿用游戏翻译。联机时各自设置，所有人使用同一个 JAR。
 
 一台调度台可以接入 1 到 16 台施工无人机。它们会分工搭建你的 `.litematic` 蓝图，飞到高处放方块，退出世界后还能续建。实际速度取决于飞行距离、供料和工序。
 
@@ -70,6 +78,6 @@ Free download · 免费使用 · 保留所有权利，模组源码不公开。�
 
 **All Rights Reserved.** You may download and play the released mod for free. Source code is private. Please share the project page with other players.
 
-The creator designed the construction workflow and tested it on a working spawner farm. OpenAI Codex generated most of the implementation and the model and texture scripts, and assisted with the documentation. The icon is a stylized render of the included drone. The screenshots show the in-game appearance preview. The mod runs without an AI service.
+The creator designed the construction workflow and tested it on a working spawner farm. OpenAI Codex generated most of the implementation and the model and texture scripts, and assisted with the documentation. The icon is a stylized render of the included drone. The screenshots show the in-game interface. The dock preview uses a sample job with simulated counts. The mod runs without an AI service.
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
