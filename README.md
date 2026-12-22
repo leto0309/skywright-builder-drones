@@ -2,24 +2,28 @@
 
 # Skywright Builder Drones · 云筑无人机
 
-[**Download 1.3.0 · 选择加载器下载**](https://github.com/leto0309/skywright-builder-drones/releases/tag/v1.3.0) · [Releases · 历史版本](https://github.com/leto0309/skywright-builder-drones/releases) · [Report a bug · 反馈问题](https://github.com/leto0309/skywright-builder-drones/issues) · [中文说明](#中文说明)
+[**Download 1.3.1 · 选择加载器下载**](https://github.com/leto0309/skywright-builder-drones/releases/tag/v1.3.1) · [Releases · 历史版本](https://github.com/leto0309/skywright-builder-drones/releases) · [Report a bug · 反馈问题](https://github.com/leto0309/skywright-builder-drones/issues) · [中文说明](#中文说明)
 
 Give a fleet of flying drones a `.litematic` file and the materials to build it. Start with one drone and connect up to 16 per dock. They split the work, reach high blocks without scaffolding and resume after you reload the world.
 
 **Minecraft Java 1.21.1 · Java 21**  
 Install one Skywright JAR for your loader. Use the same loader and JAR on the server and every client. Fabric and Quilt share a JAR and both need Fabric API. You can build from a filename and coordinates without any projection mod.
 
-| Download 1.3.0 · 下载 | Loader tested · 实测加载器 | Required mod · 必装模组 | Projection display · 投影显示 |
+| Download 1.3.1 · 下载 | Loader tested · 实测加载器 | Required mod · 必装模组 | Projection display · 投影显示 |
 | --- | --- | --- | --- |
-| [Fabric / Quilt](https://github.com/leto0309/skywright-builder-drones/releases/download/v1.3.0/skywright-fabric-1.21.1-1.3.0.jar) | Fabric 0.18.4 / Quilt 0.30.2 | [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) 0.116.19+1.21.1 | Litematica 0.19.61 + MaLiLib 0.21.10 |
-| [Forge](https://github.com/leto0309/skywright-builder-drones/releases/download/v1.3.0/skywright-forge-1.21.1-1.3.0.jar) | Forge 52.1.22 | None · 无 | Built-in outlines · 内置轮廓 |
-| [NeoForge](https://github.com/leto0309/skywright-builder-drones/releases/download/v1.3.0/skywright-neoforge-1.21.1-1.3.0.jar) | NeoForge 21.1.268 | None · 无 | Forgematica 0.4.3 + MaFgLib 0.4.3 |
+| [Fabric / Quilt](https://github.com/leto0309/skywright-builder-drones/releases/download/v1.3.1/skywright-fabric-1.21.1-1.3.1.jar) | Fabric 0.18.4 / Quilt 0.30.2 | [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) 0.116.19+1.21.1 | Litematica 0.19.61 + MaLiLib 0.21.10 |
+| [Forge](https://github.com/leto0309/skywright-builder-drones/releases/download/v1.3.1/skywright-forge-1.21.1-1.3.1.jar) | Forge 52.1.22 | None · 无 | Built-in outlines · 内置轮廓 |
+| [NeoForge](https://github.com/leto0309/skywright-builder-drones/releases/download/v1.3.1/skywright-neoforge-1.21.1-1.3.1.jar) | NeoForge 21.1.268 | None · 无 | Forgematica 0.4.3 + MaFgLib 0.4.3 |
 
 **Forge** includes a block outline preview. Enter a filename and origin, then click **Show preview**. Shift-click to rotate by 90° or Ctrl-click to change the mirror setting. Cyan outlines mark missing blocks and orange outlines mark conflicts. Use **Import & Count** to update the job.
 
 The interface, job status and warnings follow your Minecraft language. Choose English, Simplified Chinese or Traditional Chinese in **Options → Language**. Other languages use English for Skywright and keep the game's own item names. Each player can choose independently.
 
 **Back up your world before clearing terrain.** Unrestricted clearing can permanently remove builds and ores without ordinary drops, including blocks where the schematic specifies air. Check the origin and preview first. Containers and spawners are protected by default. Forced removal requires a second confirmation. The drones cannot recreate a lost spawner.
+
+### Find the new Creative tab in 1.3.1
+
+Open the Creative inventory and look for the orange Builder Drone icon. The **Skywright Builder Drones** tab puts the Skywright Dock first and the Builder Drone second. Use the arrows above the inventory if you have several pages of tabs. Both items remain available in Tools & Utilities and Search.
 
 ### First flight
 
@@ -48,7 +52,7 @@ For an existing spawner farm, align the schematic with the real spawner and leav
 
 - Supports `.litematic` format versions 4–7, up to 4 MiB, 4,096 regions and 131,072 cells including air. Keep every part of the build within 96 blocks of the dock on each axis.
 - Common vanilla blocks, water sources and bubble columns are supported. Complex blocks can need manual work. Entities, container contents and block entity data are skipped.
-- The new builds were tested in single-player with the integrated server. Dedicated checks reached initial configuration on Fabric and Quilt and mod discovery on Forge. Multiplayer across separate machines and third-party claim protection remain unverified.
+- The Creative tab and drone construction were tested in single-player on all four loaders. Multiplayer across separate machines and third-party claim protection remain unverified.
 - Use single-player or a trusted server with permission to build. Test claim protection on a backup first.
 - **Drone Skins** opens the appearance preview. Drag in a PNG skin or a supported cuboid Blockbench `.bbmodel`. Your choice is local to your client.
 
@@ -75,6 +79,8 @@ Each row below is one row of the 3 × 3 crafting grid. I = iron ingot · 铁锭,
 | ![Kestrel](kestrel.png) | ![Polar](polar.png) |
 
 ## 中文说明
+
+**1.3.1 新增独立创造模式分类。** 打开创造背包，找到橙色施工无人机图标。点击「云筑无人机」后，第一排依次是云筑调度台和施工无人机。装有多个模组时可用背包上方的箭头翻页。原版「工具与实用物品」和搜索入口仍可使用。
 
 **适用于 Minecraft Java 版 1.21.1 和 Java 21。** 按加载器选一个云筑 JAR，联机时服务器与客户端使用相同的加载器和安装包。Fabric 和 Quilt 共用一份文件，均需安装 Fabric API。仅用文件名和坐标施工，无需投影模组。 GitHub 自动生成的压缩包只含本页说明和展示素材。
 
@@ -103,7 +109,7 @@ Each row below is one row of the 3 × 3 crafting grid. I = iron ingot · 铁锭,
 
 ![共享协作界面，玩家与数量为演示数据](team-zh.png)
 
-支持格式版本 4 至 7，文件最大 4 MiB，最多 4,096 个区域，含空气最多 131,072 格，各轴离台不超过 96 格。复杂方块可能需要手放。不会复制实体、箱内物品或刷怪数据。新增版本已在单人世界的内置服务器测试。独立服务端上，Fabric 和 Quilt 已生成初始配置，Forge 已识别模组。尚未验证双机联机及第三方领地保护。建议在单机或可信的小型服务器使用，先在副本测试领地保护兼容性。
+支持格式版本 4 至 7，文件最大 4 MiB，最多 4,096 个区域，含空气最多 131,072 格，各轴离台不超过 96 格。复杂方块可能需要手放。不会复制实体、箱内物品或刷怪数据。四种加载器都已在单人世界测试创造模式分类与无人机施工。尚未验证双机联机及第三方领地保护。建议在单机或可信的小型服务器使用，先在副本测试领地保护兼容性。
 
 「无人机外观」可导入 PNG 或以立方体搭建的 Blockbench 模型，外观只对本机生效。
 
